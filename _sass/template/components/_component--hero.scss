@@ -24,9 +24,11 @@
   //   display: inline;
   // }
 
+  // Gold 300, not 200: the brighter gold 200 of the new ramp (growgood-brand D-060) is 1.08:1 on
+  // cream, too faint to read; gold 300 is 5.90:1.
   .hero__deck span.logo {
     @include typestyle($sans-lg-bld);
-    color: color(gold, X);
+    color: color(gold, XX);
   }
 
   .hero__deck img {
