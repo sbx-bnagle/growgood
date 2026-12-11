@@ -29,6 +29,11 @@
 	'gg/site/config/type-roles';
 
 
+// the theme's tokens as custom properties (--gg-color-*, --gg-role-*, D-040)
+@import
+	'gg/custom-properties';
+
+
 // import files from base folder
 @import
 	'gg/site/z_boilerplate/reset',	
@@ -68,4 +73,9 @@
 	'gg/site/template/components/component--cta',
 	'gg/site/template/components/component--footer',
 	'template/components/component--entry-list';
+
+
+// the color themes, last so a theme class wins over a component's own background (D-062)
+@import
+	'gg/themes';
 
